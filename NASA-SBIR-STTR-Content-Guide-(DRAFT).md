@@ -32,15 +32,15 @@ For government websites, this may mean avoiding the use of acronyms or jargon th
 
 For example, we might consider describing the NASA SBIR / STTR program this way: 
 
-_NASA supports entrepreneurs by providing seed funding for research and development (R&D) and demonstration of new, innovative technology that supports NASA’s mission._
+> NASA supports entrepreneurs by providing seed funding for research and development (R&D) and demonstration of new, innovative technology that supports NASA’s mission.
 
 We might also want to communicate the unique value proposition of working with NASA’s small business program: 
 
-_Working with NASA is unlike any other experience an entrepreneur will have. From world-class laboratories and facilities to missions destined to capture the imagination, NASA’s seed fund gives you unparalleled benefits over a typical incubator. _
+> Working with NASA is unlike any other experience an entrepreneur will have. From world-class laboratories and facilities to missions destined to capture the imagination, NASA’s seed fund gives you unparalleled benefits over a typical incubator. 
 
 As well as how working with NASA helps serve the greater good of the country: 
 
-_Besides developing technology that may support the future exploration of space, you’re also supporting the United State’s prosperity and security through this prestigious program._
+> Besides developing technology that may support the future exploration of space, you’re also supporting the United State’s prosperity and security through this prestigious program.
 
 The voice for public-facing NASA SBIR / STTR content should be:
 
