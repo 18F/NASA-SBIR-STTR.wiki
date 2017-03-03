@@ -1,6 +1,6 @@
 # Apply for NASA's small business seed fund, and you might help us build the next-generation rover, predict weather patterns, or conduct planetary fly-bys.
 
-The United States of America is home to some of the world’s best technological innovators.  Without you, it's harder for us to fulfil our mission.  You can help us get there, all while supporting the prosperity and security of our country.
+The United States of America is home to some of the world’s best technological innovators.  Without you, it's harder for us to fulfill our mission.  You can help us get there, all while supporting the prosperity and security of our country.
 
 Our seed fund is specifically built for small businesses, and helps stimulate technological creativity and innovation by partnering you with NASA scientists conducting cutting edge research.  We are focused on increasing the commercialization of work funded through this program in the private sector, which helps create viable, sustainable small businesses for the future.  Socially and economically disadvantaged small businesses are especially encouraged to apply. 
 
@@ -53,7 +53,7 @@ Estimated chances of an application being accepted in the first round
 Estimated percentage of Phase I awardees who apply for Phase II funding
 
 **40%**
-Phase I awardees that recieve a second round of funding (Phase II)
+Phase I awardees that receive a second round of funding (Phase II)
 
 **0**
 Number of equity shares exchanged for funding
