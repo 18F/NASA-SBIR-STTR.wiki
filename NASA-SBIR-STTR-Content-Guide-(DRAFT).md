@@ -10,7 +10,7 @@ As is the case with all 18F projects, this project adheres to the principles out
 
 While conducting user research and a service blueprint for this project, we identified key messaging themes that current and future participants seemed to want to understand about the NASA SBIR / STTR program.  At a high level, they were: 
 
-* **How do I know who to work with? ** Participants spoke to us about preparing to apply for an award very early. For many people, their first steps included finding the right team to do the work and the right match for their company or expertise in a solicitation topic.
+* **How do I know who to work with?** Participants spoke to us about preparing to apply for an award very early. For many people, their first steps included finding the right team to do the work and the right match for their company or expertise in a solicitation topic.
 
 * **How do I decide to apply?  How do I apply and win?**  Participants spoke to us about how they decided to apply for SBIR/STTR funding. Not all considerations are monetary, but most small businesses deeply consider the necessarily time investment to apply versus the expected payout (and chances of winning).
 
