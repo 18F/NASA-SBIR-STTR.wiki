@@ -1,11 +1,11 @@
-Examples of more fully-formed style guides:
+Examples of more fully-formed content guides:
 - https://github.com/18F/doi-extractives-data/wiki/Content-guide
 - https://github.com/18F/crime-data-explorer/wiki/Content-Guide 
 
 
 # Introduction
 
-Welcome to the NASA SBIR/STTR style guide! This short, informal guide offers strategies for writing content that will appeal to NASA’s diverse group of users. 
+Welcome to the NASA SBIR/STTR content guide! This short, informal guide offers strategies for writing content that will appeal to NASA’s diverse group of users. 
 
 The intent of this guide is to provide unbiased recommendations on plain language / industry-standard language to attract and retain high level participants for the SBIR / STTR program, and provide guidelines for writing more inclusive content. 
 
