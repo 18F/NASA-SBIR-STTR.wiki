@@ -5,7 +5,6 @@ Goals | Questions
 :----- | :---------
 Evaluate front page | Do people unfamiliar with the program understand what the site is about?
  | What is confusing, if anything?
-Test terms | Do people understand the term 'extractive resources'?
 Prioritize what to fix | What problems are most severe?
 
 ## Background
