@@ -103,7 +103,7 @@ Provide firms with an outline of a business plan for moving forward.
 
 ##The I-Corps Bootcamp
 
-If you're awarded a contract, you can apply to participate in our I-Corps Bootcamp.  
+If you're awarded a Phase I contract, you can apply to participate in our I-Corps Bootcamp.  
 
 The I-Corps Bootcamp is a 12 week program, completed by the last day of Phase I.  All participants attend a one day kickoff for an Entrepreneurial Immersion course, conduct multiple customer interviews, and participate in weekly webinar sessions.  Participants will also submit regular updates to their business model canvas, and attend a one-day I-Corps Bootcamp closeout.  The program is an excellent way for participants to better position their companies to move towards commercializing their idea.  
 
