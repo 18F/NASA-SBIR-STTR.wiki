@@ -25,7 +25,7 @@ This is the first test of a homepage mockup with NASA SBIR/STTR program informat
 
 ## Script
 
-link
+Script is [here](https://github.com/18F/NASA-SBIR-STTR/wiki/Front-page-testing-script).
 
 ## Test asset(s)
 
