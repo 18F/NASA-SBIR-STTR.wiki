@@ -1,17 +1,26 @@
-# Front page research plan
+# New space research plan
 
 ## Goals / Questions
 Goals | Questions
 :----- | :---------
-Evaluate front page | Do people unfamiliar with the program understand what the site is about?
- | What is confusing, if anything?
-Prioritize what to fix | What problems are most severe?
+Capture awareness of the SBIR/STTR program  | Have you heard about NASA's Small Business Innovation Research and Small Business Technology Transfer programs? 
+ | (If yes) Can you tell me more about it?
+Capture interest in pursuing NASA funding. | Knowing what you now know about the program, would you apply?
+ | (If no) Why not?
 
 ## Background
 
 NASA SBIR/STTR spoke its customers about their experience interacting with their program and created a service blueprint. One of the outcomes of this research was that efforts to streamline and template the initial application process and clarify NASA SBIR/STTR statistics and program goals would likely be very effective in increasing participation, especially from non-traditional groups. NASA SBIR/STTR should also leverage the NASA brand as a selling point.
 
-This is the first test of a homepage mockup with NASA SBIR/STTR program information written in plain language.
+Through a series of 1:1 interviews and group workshops, we want to better understand why or why not a qualified applicant would apply for the SBIR/STTR program. 
+
+### Screening
+We are primarily interested in speaking with companies / investors that:
+
+* Have little to know knowledge of the SBIR/STTR program, or 
+* Have heard of the program but would not consider applying,
+* Are an entrepreneur / investor who otherwise might become involved with the program,
+* Have not successfully participated in the SBIR / STTR programs previously.
 
 ### Metrics
 
