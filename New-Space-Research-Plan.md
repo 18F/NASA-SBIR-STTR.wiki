@@ -34,8 +34,17 @@ We are primarily interested in speaking with companies / investors that:
 
 ## Script
 
-Script is [here](https://github.com/18F/NASA-SBIR-STTR/wiki/Front-page-testing-script).
+Script is [here](New-Space-testing-script).
 
 ## Test asset(s)
 
-[Here's the printout](https://cloud.githubusercontent.com/assets/4827522/23862817/3c800ece-07cb-11e7-8206-f827ee7832e2.png) we used to test.
+Stuff.
+
+### Time blocking
+
+Pre-workshop prep hours: 8
+Workshop participation hours: 16
+Post-workshop synthesis: 8
+
+Total: 32
+
