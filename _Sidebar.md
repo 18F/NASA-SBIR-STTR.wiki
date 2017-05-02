@@ -2,7 +2,11 @@
 * [Content Guide](Content-Guide)
 * [Style Guide](Style-Guide)
 
-### Research
+### New Space Research
+* [New space research plan](New-Space-Research-Plan)
+* [New space research script](New-Space-Research-Script)
+
+### Front Page Research
 * [Front page research plan](Front-page-research-plan)
 * [Front page testing script](Front-page-testing-script)
 
