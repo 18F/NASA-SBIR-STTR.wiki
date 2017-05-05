@@ -17,9 +17,16 @@ Capture insights into the competitiveness of the program | Would you pursue NASA
 
 ## Background
 
-NASA SBIR/STTR spoke its customers about their experience interacting with their program and created a service blueprint. One of the outcomes of this research was that efforts to streamline and template the initial application process and clarify NASA SBIR/STTR statistics and program goals would likely be very effective in increasing participation, especially from non-traditional groups. NASA SBIR/STTR should also leverage the NASA brand as a selling point.
+In late 2016 / early 2017 our team spoke to NASA SBIR / STTR participants about their experiences with the program.  While the majority of our interviewees were already familiar with the program and / or had participated in the program, one of the key areas we did not explore in depth was prospective participants who hadn't heard of the program before, but might make strong candidates.  We explored this a little during our later hallway testing of an early prototype, but we expect this conference will provide a better opportunity to capture that insight.  Through a series of 1:1 interviews, we want to better understand why or why not a qualified applicant would apply for the SBIR/STTR program. 
 
-Through a series of 1:1 interviews and group workshops, we want to better understand why or why not a qualified applicant would apply for the SBIR/STTR program. 
+An additional goal is to better understand NASA's hopes for improving the program through an eventual pilot program.  In mid-2017 the NASA SBIR/STTR program provided an early outline for the pilot.  In order to better understand the likelihood that the pilot will attract the right applicants and help position them for success, we intend to hold a 1 1/2 hour workshop session with workshop participants during a lunch break during the conference. 
+
+We anticipate the format will follow a 90/6/6 format, across up to six different tables (so six groups of six participants, discussing 6 key objectives of the pilot and the SBIR / STTR program over 90 minutes). 
+
+Groups will be divided amongst representatives of the government, investors (including large systems integrators), and small businesses / entrepreneurs.
+
+One of the outcomes of this research was that efforts to streamline and template the initial application process and clarify NASA SBIR/STTR statistics and program goals would likely be very effective in increasing participation, especially from non-traditional groups. NASA SBIR/STTR should also leverage the NASA brand as a selling point. 
+
 
 ### Screening
 In order to make the event as successful as possible, we are primarily interested in speaking with companies / investors that:
