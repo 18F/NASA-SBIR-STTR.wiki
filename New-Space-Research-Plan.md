@@ -43,6 +43,13 @@ In order to make the event as successful as possible, we are primarily intereste
 * Whether participants 
 
 ## Methods
+
+#### 1:1 Interviews
+* 10-15 min interviews people who are unfamiliar with NASA SBIR/STTR
+* Notes
+* Artifacts - prototype screen, other
+
+#### Listening Session / Workshop
 * 10/10/10 exercise to build towards pilot project vetting and involvement. 
 * Notes
 * Artifacts - Pilot walk-through document and script. 
