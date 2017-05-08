@@ -50,13 +50,13 @@ In order to make the event as successful as possible, we are primarily intereste
 * Artifacts - prototype screen, other
 
 #### Listening Session / Workshop
-* 10/10/10 exercise to build towards pilot project vetting and involvement. 
+* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to build towards pilot project vetting and involvement.
 * Notes
 * Artifacts - Pilot walk-through document and script. 
 
 ## Script
 
-Script TBD. 
+Script TBD, but an [example script is here](https://github.com/18F/C2/wiki/Sprint-5:-Interaction-model-June-2016).  
 
 ## Test asset(s)
 
