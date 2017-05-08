@@ -1,5 +1,4 @@
-# Front page content testing script
-
+# 1:1 script
 
 ## Introductory comments
 
@@ -9,27 +8,11 @@ Very brief discussion of the purpose of today’s test: “My goal today is to g
 
 ## Screening questions
 
-- Would you consider yourself a small business / startup / entrepreneur?
-- What’s your job? What do you do?
-- How big is your company?
-- Where do you look for funding?
-- Have you applied for government funding before?  If so where and how often?
+[copy from research plan]
 
 ## Main section
 
-Ask: **What’s your job? What do you do?**
-
-"I’ve got a printed version of the front page here. Imagine somebody sent you a link to this site and this is what popped up in front of you when you clicked on the link. If you could, please put a question mark next to anything (word, phrase, section, prompt) that you find confusing. Put a plus sign next to anything that makes sense to you and that you'd like more information about. Finally, draw a minus sign next to anything you're not interested in/want to see less of."
-
-As they work through the page: Ask follow-up questions as necessary, encourage them to follow their own process (i.e. it’s fine for them to do one read-through before they start highlighting), and respond to any questions with further discussion.
-
-1. "OK. First of all, can you tell me (in your own words) what you think this site is for?"
-
-1. "Who do you think the intended audience is for the site?" or "Who do you think this site is for?"
-
-1. "What other questions do you have about this site, if any?"
-
-
+TBD
 
 ## Wrap-up
 
