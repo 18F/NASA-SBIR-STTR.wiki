@@ -38,17 +38,18 @@ In order to make the event as successful as possible, we are primarily intereste
 
 ### Metrics
 
-* Whether participants understand what the site is about
-* Whether participants seem engaged/excited to learn more and click into content
+* Whether participants understand what the pilot program is about. 
+* Whether participants seem engaged/excited to learn more, and indicate a willingness to participate. 
+* Whether participants 
 
 ## Methods
-* 10-15 min in-person interviews with attendees who are unfamiliar with NASA SBIR/STTR
+* 10/10/10 exercise to build towards pilot project vetting and involvement. 
 * Notes
-* Artifacts (NASA SBIR one-pager, other test assets or prompts as useful)
+* Artifacts - Pilot walk-through document and script. 
 
 ## Script
 
-Script is [here](New-Space-testing-script).
+Script TBD. 
 
 ## Test asset(s)
 
