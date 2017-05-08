@@ -12,18 +12,9 @@ June 29 (noon - 1:30 PM)
 
 ## Overview
 There are two themes we want to address with our research.  
-1. Why would or wouldn't a qualified participant pursue NASA funding; and
-2. Does NASA's vision for a future pilot adequately address identified concerns or limitations of the program?
-
-Other questions we might attempt to answer: 
-
-1. If the person does know about the program, did they respond to the RFI?
-
-E.g: Did you respond to our RFI? If so, we don’t need to talk to them.
-·       What are the dream questions you’d ask this audience?
-·       Need to consider the groups of attendees and focus on who we want; or do we want some of each group?
-·       One set of questions that is more user centric: what do you know about us? (I think these two are Chris)
-·       A set more pilot centered; here’s what NASA is thinking, what do you think of that?
+1. Why would or wouldn't a qualified participant pursue NASA funding;
+2. Can participants define a pilot project that they would want to participate in; and
+3. Does NASA's vision for a future pilot adequately address identified concerns or expecations of participants?
 
 ## Goals / Questions
 Goals | Questions
@@ -71,9 +62,18 @@ In order to make the event as successful as possible, we are primarily intereste
 * Artifacts - prototype screen, other
 
 #### Listening Session / Workshop
-* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a successful pilot project.  Assist in building towards pilot project vetting and involvement.  
+Format: 
+- Break participants into groups of six people, a facilitator presents the pilot project scenario.
+- Participants first openly discuss the scenario and choose one of three challenges to attempt to design a solution for.
+- Following prompts, participants (individually) create a pilot they'd want to participate in, and write what “touch points” (websites, people, events) they would expect to use at each stage on sticky notes.
+- Participants individually write what they'd need to know and / or understand, and identify key elements for each phase  
+on sticky notes (of a different color), then come up and post them.
+- Dot voting and open discussion pilot ideas. 
+
+Alternate: 
+* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of the NASA pilot project.  Assist in building towards pilot project vetting and involvement.  
 * Notes
-* Artifacts - Pilot walk-through document and script. 
+* Artifacts - Chart paper, general stages from service blueprint.  Pilot walk-through document and script. 
 
 ## Script
 
@@ -81,7 +81,6 @@ Other insights for consideration (TBD):
 * If you could ask NASA anything, what would it be?
 * If you could ask the participants anything, what would it be?
 
-Script TBD, but an [example script is here](https://github.com/18F/C2/wiki/Sprint-5:-Interaction-model-June-2016).  
 
 ## Test asset(s)
 
