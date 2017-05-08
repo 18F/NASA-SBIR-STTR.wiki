@@ -1,9 +1,29 @@
 # New space research plan
 
+## Schedule (tentative)
+June 27, first day of New Space
+June 28 (innovation panel also scheduled for this day)
+  a.  One-on-ones NASA personnel (15-20 min).  
+  b.  Creation of interview share-out
+June 29 (noon - 1:30 PM)
+  a.  Presentation of pilot program outline. 
+  b.  Presentation of interview share-out. 
+  c.  Exercise (see below)
+
 ## Overview
 There are two themes we want to address with our research.  
 1. Why would or wouldn't a qualified participant pursue NASA funding; and
 2. Does NASA's vision for a future pilot adequately address identified concerns or limitations of the program?
+
+Other questions we might attempt to answer: 
+
+1. If the person does know about the program, did they respond to the RFI?
+
+E.g: Did you respond to our RFI? If so, we don’t need to talk to them.
+·       What are the dream questions you’d ask this audience?
+·       Need to consider the groups of attendees and focus on who we want; or do we want some of each group?
+·       One set of questions that is more user centric: what do you know about us? (I think these two are Chris)
+·       A set more pilot centered; here’s what NASA is thinking, what do you think of that?
 
 ## Goals / Questions
 Goals | Questions
@@ -35,6 +55,7 @@ In order to make the event as successful as possible, we are primarily intereste
 * Have heard of the program but would not consider applying,
 * Are an entrepreneur / investor who otherwise might become involved with the program,
 * Have not successfully participated in the SBIR / STTR programs previously.
+* Did not apply to the RFI. 
 
 ### Metrics
 
@@ -50,11 +71,15 @@ In order to make the event as successful as possible, we are primarily intereste
 * Artifacts - prototype screen, other
 
 #### Listening Session / Workshop
-* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to build towards pilot project vetting and involvement.
+* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a successful pilot project.  Assist in building towards pilot project vetting and involvement.  
 * Notes
 * Artifacts - Pilot walk-through document and script. 
 
 ## Script
+
+Other insights for consideration (TBD):
+* If you could ask NASA anything, what would it be?
+* If you could ask the participants anything, what would it be?
 
 Script TBD, but an [example script is here](https://github.com/18F/C2/wiki/Sprint-5:-Interaction-model-June-2016).  
 
