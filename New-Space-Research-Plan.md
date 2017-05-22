@@ -12,9 +12,9 @@ June 29 (noon - 1:30 PM)
 
 ## Overview
 There are two themes we want to address with our research.  
-1. Why would or wouldn't a qualified participant pursue NASA funding;
-2. Can participants define elements of a pilot project that they would participate in; and
-3. Does NASA's vision for a future pilot adequately address identified concerns or expecations of participants?
+1. Let's understand the barriers (real or unreal) perceived by potential program participants;
+2. Let's understand what a potential program participant would want to see in a program, and what it would provide; and
+3. Let's check for alignment between what potential program participants want and what NASA envisions.  Are we adequately addressing needs and expectations for future participants?
 
 ## Goals / Questions
 Goals | Questions (1:1)
@@ -47,10 +47,10 @@ One of the outcomes of this research was that efforts to streamline and template
 ### Screening
 In order to make the event as successful as possible, we are primarily interested in speaking with companies / investors that:
 
-* Have little to know knowledge of the SBIR/STTR program, or 
-* Have heard of the program but would not consider applying,
-* Are an entrepreneur / investor who otherwise might become involved with the program,
-* Have not successfully participated in the SBIR / STTR programs previously.
+* Have little to know knowledge of the government funding (and in particular the SBIR/STTR program), or 
+* Have some exposure to government funding and / or the program but might not consider applying;
+* Are an entrepreneur / investor who otherwise might become involved with the program;
+* Have not successfully participated in the SBIR / STTR programs previously; and
 * Did not respond to the RFI. 
 
 ### Metrics
@@ -61,7 +61,7 @@ In order to make the event as successful as possible, we are primarily intereste
 ## Methods
 
 #### 1:1 Interviews
-* 10-15 min interviews people who are unfamiliar with NASA SBIR/STTR
+* 10-15 min interviews people who are unfamiliar with government funding (and in particular the NASA SBIR/STTR program)
 * Notes
 * Artifacts - prototype screen, other
 
@@ -69,15 +69,16 @@ In order to make the event as successful as possible, we are primarily intereste
 Goal: Identify innovative ways to improve the NASA pilot program. 
 
 Format: 
-- Break participants into groups of six people, a facilitator presents the pilot project scenario.
-- Participants first openly discuss the scenario and choose one of three challenges to attempt to design a solution for.
-- Following prompts, participants (individually) create a pilot they'd want to participate in, and write what “touch points” (websites, people, events) they would expect to use at each stage on sticky notes. 
-- Participants individually write what they'd need to know and / or understand, and identify key elements for each phase  
-on sticky notes (of a different color), then come up and post them.
-- Participants would identify how long each stage should take. 
-- Each group presents their pilot to the larger group. 
-- Dot voting and open discussion on pilot proposals. 
-- NASA presents wrap-up with thoughts on own pilot. 
+
+Setup: Place sticky notes and pens / markers on each table.  Place large poster paper sheets on the walls, with one titled "parking lot".  
+
+Prompt #1: "In the next 3 minutes, write down at least three things you understand about government funding."  Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall.  As they do so, encourage participants to group similar stickies together in themes. 
+
+Take the next 20 minutes to talk openly around perceived pain points. 
+
+Prompt #2: "In the next 3 minutes, write down three things you'd like to see in a future NASA funding opportunity." Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall.  As they do so, encourage participants to group similar stickies together in themes. 
+
+Prompt #3: "Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?"  
 
 Alternate: 
 * A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of the NASA pilot project.  Assist in building towards pilot project vetting and involvement.  
