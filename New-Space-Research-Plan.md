@@ -47,7 +47,7 @@ In order to make the event as successful as possible, we are primarily intereste
 * Artifacts - prototype screen, other
 
 #### Listening Session / Workshop
-Goal: Identify innovative ways to improve the NASA SBIR-STTR program. 
+Goal: Identify innovative ways to improve the NASA SBIR-STTR program.  May follow the [KJ Method](https://methods.18f.gov/discover/kj-method/). 
 
 Goals | Prompts for Workshop
 :----- | :---------
