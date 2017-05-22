@@ -15,7 +15,7 @@ There are two themes we want to address with our research.
 2. Let's understand what a potential program participant would want to see in a program, and what it would provide; and
 3. Let's check for alignment between what potential program participants want and what NASA envisions.  Are we adequately addressing needs and expectations for future participants?
 
-## Goals / Questions
+## Goals / Questions for 1:1
 Goals | Questions (1:1)
 :----- | :---------
 Capture awareness of the SBIR/STTR program  | Have you heard about NASA's Small Business Innovation Research and Small Business Technology Transfer programs? 
@@ -24,12 +24,6 @@ Capture interest in pursuing NASA funding. | Knowing what you now know about the
  | (If no) Why not?
 Capture insights into the competitiveness of the program | Would you pursue NASA funding instead of funding elsewhere?
  | (If no) Why not?
-
-Goals | Questions (Workshop)
-:----- | :---------
-Capture key elements of a pilot project as identified by participants | What would your ideal pilot program look like?
-Capture insights into the competitiveness of the program | What would you do to differentiate your program from competitors?
-Identify key selling points of the proposed NASA pilot | What would be the top reason you'd consider applying to the new NASA pilot program?
 
 ### Screening
 In order to make the event as successful as possible, we are primarily interested in speaking with companies / investors that:
@@ -53,7 +47,13 @@ In order to make the event as successful as possible, we are primarily intereste
 * Artifacts - prototype screen, other
 
 #### Listening Session / Workshop
-Goal: Identify innovative ways to improve the NASA pilot program. 
+Goal: Identify innovative ways to improve the NASA SBIR-STTR program. 
+
+Goals | Prompts for Workshop
+:----- | :---------
+Understand the perception of government funding, and NASA funding in particular | Write down at least three things you understand about government funding.
+Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a future NASA funding opportunity.
+Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?
 
 Format: 
 
