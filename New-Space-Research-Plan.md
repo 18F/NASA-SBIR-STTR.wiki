@@ -34,7 +34,7 @@ Understand what participants would want to see as part of a government-funded pr
 Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?
 
 ### Facilitators
-18F: Chris Goranson, Jamie Albrecht
+18F: Chris Goranson, Jamie Albrecht  
 NASA: Jenn Gustetic, Dan Carpenter
 
 ### Format
