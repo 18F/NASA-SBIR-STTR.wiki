@@ -13,29 +13,14 @@ There are two themes we want to address with our research.
 2. Let's understand what a potential program participant would want to see in a program, and what it would provide; and
 3. Let's check for alignment between what potential program participants want and what NASA envisions.  Are we adequately addressing needs and expectations for future participants?
 
-## Goals / Questions for 1:1
-Goals | Questions (1:1)
-:----- | :---------
-Capture awareness of the SBIR/STTR program  | Have you heard about NASA's Small Business Innovation Research and Small Business Technology Transfer programs? 
- | (If yes) Can you tell me more about it?
-Capture interest in pursuing NASA funding. | Knowing what you now know about the program, would you apply?
- | (If no) Why not?
-Capture insights into the competitiveness of the program | Would you pursue NASA funding instead of funding elsewhere?
- | (If no) Why not?
-
-### Screening
-In order to make the event as successful as possible, we are primarily interested in speaking with companies / investors that:
+### Participants
+We are interested in speaking with companies / investors that:
 
 * Have little to know knowledge of the government funding (and in particular the SBIR/STTR program), or 
 * Have some exposure to government funding and / or the program but might not consider applying;
 * Are an entrepreneur / investor who otherwise might become involved with the program;
 * Have not successfully participated in the SBIR / STTR programs previously; and
 * Did not respond to the RFI. 
-
-### Metrics
-
-* Whether participants understand what the pilot program is about. 
-* Whether participants seem engaged/excited to learn more, and indicate a willingness to participate. 
 
 ## Methods
 
@@ -56,7 +41,7 @@ NASA: Jenn Gustetic, Dan Carpenter
 
 Setup: Place sticky notes and pens / markers on each table.  Place large poster paper sheets on the walls, with one titled "parking lot".  
 
-Intro: Jenn sets the stage for the workshop, what NASA hopes to learn, and introduces the 18F team.  Chris and Jamie introduce the format of the workshop, and what we're trying to learn. 
+Intro: Jenn sets the stage for the workshop, what NASA hopes to learn, and introduces the 18F team.  Chris introduces the format of the workshop, and what we're trying to learn. 
 
 Chris introduces the first prompt.  Jamie, Jenn and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise.  Anything that needs to be immediately addressed and / or clarified is, other items are collected for the parking lot. 
 
@@ -66,7 +51,7 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+Chris calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
 
 At the end of 20 minutes, Chris turns it over to Jamie, who introduces the second prompt: 
 
@@ -76,7 +61,7 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Chris calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
 
 At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt: 
 
@@ -86,15 +71,12 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Jenn calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Chris and Dan add further definition to themes as we go. 
+Jenn calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jamie and Dan add further definition to themes as we go. 
 
 Chris highlights next steps for the team - what we'll do with the information going forward.  Jenn closes out the session by thanking the participants, highlights other opportunities to get involved, and asks for any final questions and / or feedback.  
 
 
-
-
-
-Backup activity: 
+Backup activities: 
 * A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a future pilot project.  Assist in building towards a project that involves vetting and involvement.  
 * Notes
 * Artifacts - Chart paper, general stages from service blueprint.  Pilot walk-through document and script. 
@@ -108,6 +90,16 @@ Other insights for consideration (TBD):
 ## Test asset(s)
 
 See above. 
+
+## Goals / Questions for 1:1
+Goals | Questions (1:1)
+:----- | :---------
+Capture awareness of the SBIR/STTR program  | Have you heard about NASA's Small Business Innovation Research and Small Business Technology Transfer programs? 
+ | (If yes) Can you tell me more about it?
+Capture interest in pursuing NASA funding. | Knowing what you now know about the program, would you apply?
+ | (If no) Why not?
+Capture insights into the competitiveness of the program | Would you pursue NASA funding instead of funding elsewhere?
+ | (If no) Why not?
 
 ### Time blocking
 
@@ -132,3 +124,9 @@ One of the outcomes of this research was that efforts to streamline and template
 * 10-15 min interviews people who are unfamiliar with government funding (and in particular the NASA SBIR/STTR program)
 * Notes
 * Artifacts - prototype screen, other
+
+### Metrics
+
+* Whether participants understand what the pilot program is about. 
+* Whether participants seem engaged/excited to learn more, and indicate a willingness to participate. 
+
