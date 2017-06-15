@@ -35,7 +35,7 @@ Identify key characteristics or messaging themes that we could change right now 
 
 ### Facilitators
 18F: Chris Goranson, Jamie Albrecht  
-NASA: Jenn Gustetic, Dan Carpenter
+NASA: Jenn Gustetic, Dan Carpenter, Alex Budz
 
 ### Format
 
@@ -43,7 +43,7 @@ Setup: Place sticky notes and pens / markers on each table.  Place large poster 
 
 Intro: Jenn sets the stage for the workshop, what NASA hopes to learn, and introduces the 18F team.  Chris introduces the format of the workshop, and what we're trying to learn. 
 
-Chris introduces the first prompt.  Jamie, Jenn and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise.  Anything that needs to be immediately addressed and / or clarified is, other items are collected for the parking lot. 
+Chris introduces the first prompt.  Jamie, Jenn, Alex and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise.  Anything that needs to be immediately addressed and / or clarified is, other items are collected for the parking lot. 
 
 Prompt #1: "In the next 3 minutes, write down at least three things you understand about government funding."  Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall.  As they do so, encourage participants to group similar stickies together in themes. 
 
@@ -51,7 +51,7 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Chris calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+Chris calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Jenn, Alex and Dan add further definition to themes as we go. 
 
 At the end of 20 minutes, Chris turns it over to Jamie, who introduces the second prompt: 
 
@@ -61,7 +61,7 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn, Alex and Dan add further definition to themes as we go. 
 
 At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt: 
 
@@ -71,7 +71,7 @@ All facilitators mingle around the room to help participants add stickies to the
 
 **Take the next 20 minutes to talk openly around perceived pain points.**
 
-Jenn calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jamie and Dan add further definition to themes as we go. 
+Jenn calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jamie, Alex and Dan add further definition to themes as we go. 
 
 Chris highlights next steps for the team - what we'll do with the information going forward.  Jenn closes out the session by thanking the participants, highlights other opportunities to get involved, and asks for any final questions and / or feedback.  
 
