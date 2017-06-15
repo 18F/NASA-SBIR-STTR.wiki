@@ -50,20 +50,54 @@ Understand the perception of government funding, and NASA funding in particular 
 Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a future NASA funding opportunity.
 Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?
 
-Format: 
+### Facilitators
+18F: Chris Goranson, Jamie Albrecht
+NASA: Jenn Gustetic, Dan Carpenter
+
+### Format
 
 Setup: Place sticky notes and pens / markers on each table.  Place large poster paper sheets on the walls, with one titled "parking lot".  
 
+Intro: Jenn sets the stage for the workshop, what NASA hopes to learn, and introduces the 18F team.  Chris and Jamie introduce the format of the workshop, and what we're trying to learn. 
+
+Chris introduces the first prompt.  Jamie, Jenn and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise.  Anything that needs to be immediately addressed and / or clarified is, other items are collected for the parking lot. 
+
 Prompt #1: "In the next 3 minutes, write down at least three things you understand about government funding."  Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall.  As they do so, encourage participants to group similar stickies together in themes. 
 
-Take the next 20 minutes to talk openly around perceived pain points. 
+All facilitators mingle around the room to help participants add stickies to the wall and group items in similar themes. 
+
+**Take the next 20 minutes to talk openly around perceived pain points.**
+
+Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+
+At the end of 20 minutes, Chris turns it over to Jamie, who introduces the second prompt: 
 
 Prompt #2: "In the next 3 minutes, write down three things you'd like to see in a future NASA funding opportunity." Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall.  As they do so, encourage participants to group similar stickies together in themes. 
 
+All facilitators mingle around the room to help participants add stickies to the wall and group items in similar themes. 
+
+**Take the next 20 minutes to talk openly around perceived pain points.**
+
+Chris calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Jenn and Dan add further definition to themes as we go. 
+
+At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt: 
+
 Prompt #3: "Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?"  
 
-Alternate: 
-* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of the NASA pilot project.  Assist in building towards pilot project vetting and involvement.  
+All facilitators mingle around the room to help participants add stickies to the wall and group items in similar themes. 
+
+**Take the next 20 minutes to talk openly around perceived pain points.**
+
+Jenn calls on participants fielding questions as they arise.  Jamie takes notes on identified pain points.  Chris and Dan add further definition to themes as we go. 
+
+Chris highlights next steps for the team - what we'll do with the information going forward.  Jenn closes out the session by thanking the participants, highlights other opportunities to get involved, and asks for any final questions and / or feedback.  
+
+
+
+
+
+Backup activity: 
+* A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a future pilot project.  Assist in building towards a project that involves vetting and involvement.  
 * Notes
 * Artifacts - Chart paper, general stages from service blueprint.  Pilot walk-through document and script. 
 
