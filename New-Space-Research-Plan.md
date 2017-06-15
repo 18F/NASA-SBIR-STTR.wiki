@@ -41,11 +41,6 @@ In order to make the event as successful as possible, we are primarily intereste
 
 ## Methods
 
-#### 1:1 Interviews
-* 10-15 min interviews people who are unfamiliar with government funding (and in particular the NASA SBIR/STTR program)
-* Notes
-* Artifacts - prototype screen, other
-
 #### Listening Session / Workshop
 Goal: Identify innovative ways to improve the NASA SBIR-STTR program.  May follow the [KJ Method](https://methods.18f.gov/discover/kj-method/). 
 
@@ -100,3 +95,8 @@ We anticipate the format will follow a 90/6/6 format, across up to six different
 Groups will be divided amongst representatives of the government, investors (including large systems integrators), and small businesses / entrepreneurs.
 
 One of the outcomes of this research was that efforts to streamline and template the initial application process and clarify NASA SBIR/STTR statistics and program goals would likely be very effective in increasing participation, especially from non-traditional groups. NASA SBIR/STTR should also leverage the NASA brand as a selling point. 
+
+#### 1:1 Interviews
+* 10-15 min interviews people who are unfamiliar with government funding (and in particular the NASA SBIR/STTR program)
+* Notes
+* Artifacts - prototype screen, other
