@@ -2,12 +2,10 @@
 
 ## Schedule (tentative)  
 June 27, first day of New Space  
-June 28 (innovation panel also scheduled for this day)  
-1. One-on-ones NASA personnel (15-20 min).    
-2. Creation of interview share-out  
+June 28 (innovation panel also scheduled for this day)   
 June 29 (noon - 1:30 PM)  
 1. Workshop activity (see below)
-2. Presentation of interview share-out   
+2. Presentation of interviews share-out (optional)
 
 ## Overview
 There are two themes we want to address with our research.  
