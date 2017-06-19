@@ -113,5 +113,7 @@ Jenn closes the workshop with next steps including:
 ### Time
 
 Pre-workshop prep hours: 8 hours
+
 Workshop participation hours: 16 hours
+
 Post-workshop synthesis: 8 hours
