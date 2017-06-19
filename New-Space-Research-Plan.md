@@ -6,8 +6,9 @@ The NASA and 18F teams are attending the New Space conference in San Francisco, 
 In late 2016 and early 2017, the 18F team spoke to NASA SBIR and STTR participants about their experiences with the programs. Most of our interviewees were already familiar with the program and or had participated before. We did not have a chance to learn from prospective participants unfamiliar with the program. We hope this conference will provide an opportunity to talk to folks in this group. Through 1:1 interviews and a facilitated group activity, we want to learn more about the barriers to applying to the NASA SBIR and STTR programs, and how NASA might improve the program to meet user needs.
 
 ### Schedule 
-June 28: innovation panel and 1:1s with participants
-June 29: facilitated workshop activity from 12pm - 1:30 pm
+Wednesday, June 28: innovation panel and 1:1s with participants
+
+Thursday, June 29: facilitated workshop activity from 12pm - 1:30 pm
 
 ### Overarching research questions:  
 1. What are the barriers to participation in the NASA SBIR and STTR programs?
@@ -39,7 +40,7 @@ Goals | Questions
 :----- | :---------
 Capture awareness of the SBIR/STTR program  | Have you heard about NASA's Small Business Innovation Research and Small Business Technology Transfer programs? If yes, can you tell me more about it? If no, what questions do you have?
 Capture interest in pursuing NASA funding | Knowing what you now know about the program, what would you do next? Why? What do you want to know more about? What concerns do you have? 
-Capture insights into the competitiveness of the program | Would you pursue NASA funding instead of funding elsewhere? If no, why not?
+Capture insights into the competitiveness of the program | How do you decide what funding to pursue? How do you see the NASA opportunity factoring into that decision? Why?
 
 
 ### Materials
@@ -56,9 +57,9 @@ Overarching goal: identify innovative ways to improve the NASA SBIR-STTR program
 
 Goals | Prompts 
 :----- | :---------
-Understand the perception of government funding, and NASA funding in particular | Write down at least three things you understand about government funding.
-Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a future NASA funding opportunity.
-Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?
+Understand the perception of government funding, and NASA funding in particular | Write down at least three things you know about how the federal government interacts with small businesses.
+Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a NASA program that supports small businesses.
+Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What interests you?  What would you like to know more about?  What is confusing or doesn't make sense to you? 
 
 ### Materials
 * Markers
@@ -73,48 +74,44 @@ Introduction: Jenn sets the stage for the workshop, what NASA hopes to learn, an
 
 Chris introduces the first prompt. Jamie, Jenn, Alex, and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise. We will address questions related to the activity, but other topics should be collected for the parking lot. 
 
-Prompt #1: In the next 3 minutes, write down at least three things you understand about government funding.  Ask participants to do so individually. When finished, ask participants to stand up and share their observations and add them to the wall. As they do so, encourage participants to group similar stickies together in themes. 
+Prompt #1: In the next three minutes, write down at least three things you know about how the federal government interacts with small businesses. Participants should do this individually. After three minutes, one by one, ask them to stand up, share their observations, and add each sticky note to the wall. Encourage participants to group similar stickies together in themes. Follow this format for the next two prompts.
 
 Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes. 
 
-**Take the next 20 minutes to talk openly around perceived pain points.**
+**Take the next 20 minutes to discuss.** Chris facilitates the conversation and Jamie takes notes. The rest of the facilitators contribute to the conversation. 
 
-Chris calls on participants fielding questions as they arise and Jamie takes notse.  Jenn, Alex, and Dan add f
+At the end of 20 minutes, Jamie introduces the next prompt.
 
-At the end of 20 minutes, Chris turns it over to Jamie, who introduces the second prompt: 
+Prompt #2: Write down three things you'd like to see in a NASA program that supports small businesses. 
 
-Prompt #2: "In the next 3 minutes, write down three things you'd like to see in a future NASA funding opportunity." Ask participants to do so individually.  When finished, ask participants to stand up and share their observations and add them to the wall. As they do so, encourage participants to group similar stickies together in themes. 
+**Take the next 20 minutes to discuss.** Jamie facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
 
-Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes. 
+At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt.  
 
-**Take the next 20 minutes to discuss.**
+Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written]. What interests or strikes you most?  What would you like to know more about?  What is confusing or doesn't make sense to you?  
 
-Jamie calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jenn, Alex and Dan add further definition to themes as we go. 
+**Take the next 20 minutes to discuss.** Jenn facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
 
-At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt: 
+After 20 minutes, Chris ends the activity, and thanks everyone for their time. He shares:
+* What we will do with this information
 
-Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written].  What do you like?  What do you not like?  What would you change?"  
+Jenn closes the workshop with next steps including:
+* What to expect from the results
+* Other ways to get involved
+* How to follow up
 
-Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes.  
+## Appendix
 
-**Take the next 20 minutes to discuss.**
+### What to do if there are too many participants for the room size
+* See if the participant is willing to do a 1:1 with NASA during the conference
+* Give them a way to get in touch with NASA after the event (bring business cards, printed prompts from the workshop)
 
-Jenn calls on participants fielding questions as they arise.  Chris takes notes on identified pain points.  Jamie, Alex and Dan add further definition to themes as we go. 
-
-Chris highlights next steps for the team - what we'll do with the information going forward.  Jenn closes out the session by thanking the participants, highlights other opportunities to get involved, and asks for any final questions and / or feedback.  
-
-## Backup activity: 
+### Backup activity: 
 * A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a future pilot project.
 
-Other insights for consideration (TBD):
-* If you could ask NASA anything, what would it be?
-* If you could ask the participants anything, what would it be?
 
+### Time
 
-### Time blocking
-
-Pre-workshop prep hours: 8
-Workshop participation hours: 16
-Post-workshop synthesis: 8
-
-Total: 32
+Pre-workshop prep hours: 8 hours
+Workshop participation hours: 16 hours
+Post-workshop synthesis: 8 hours
