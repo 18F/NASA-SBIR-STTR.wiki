@@ -9,15 +9,15 @@ In late 2016 and early 2017, the 18F team spoke to NASA SBIR and STTR participan
 ### Schedule 
 Wednesday, June 28: 
 - Ad-hoc 1:1 Interviews using similar, open ended questions from Workshop, or earlier questions from our research (Jamie / Alex)
-- innovation panel @ 4:15 PM - 5:15 PM
+- Public-funded Innovation Panel featuring Jenn @ 4:15 PM - 5:15 PM
 - 1:1s with participants, 5:30 PM - 6:30 PM 
 
 Thursday, June 29: facilitated workshop activity from 12pm - 1:30 pm
 
-### Overarching research question / guiding prompts (Jamie):  
-1. What are your current thoughts around government funding for small businesses and entrepreneurs?
+### Overarching research questions and guiding prompts:  
+1. What are participants' current thoughts about government funding for small businesses and entrepreneurs?
 2. What do potential program participants need and want from a government funded program?  Why?
-3. Do you know about the NASA SBIR / STTR program?  What would you change today if you could?
+3. What do participants know about the NASA SBIR and STTR programs?  What would they change?
 
 ### Facilitators
 18F: Chris Goranson, Jamie Albrecht  
