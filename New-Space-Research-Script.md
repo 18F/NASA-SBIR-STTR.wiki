@@ -18,7 +18,7 @@ Thank you. Do you have any questions before we get started?
 5. Knowing a bit about the program, what would you do next? Would you or anyone else you know consider applying? Why or why not? What would you want to see from the program?
 6. If there's time, show the prototype or something from NASA pilot, and ask for feedback
  
-Grab-bag of follow-up prompts. See also these interviewing tips.
+Grab-bag of follow-up prompts. See also these .[interviewing tips (http://pages.ucsd.edu/~dkjordan/resources/InterviewingTips.html)
 * Why did that happen?
 * What happened next?
 * How typical is that?
@@ -30,5 +30,3 @@ Grab-bag of follow-up prompts. See also these interviewing tips.
 ## Closing comments
 
 Thank you for taking the time to chat with me today! If you have any follow-up questions, or if you want to be involved in future usability tests of our work, please feel free to contact the NASA program office [provide contact info].
-
-
