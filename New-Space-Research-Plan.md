@@ -78,21 +78,23 @@ Prompt #1: In the next three minutes, write down at least three things you know 
 
 Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes. 
 
-**Take the next 20 minutes to discuss.** Chris facilitates the conversation and Jamie takes notes. The rest of the facilitators contribute to the conversation. 
+**Take the next 15 minutes to discuss.** Chris facilitates the conversation and Jamie takes notes. The rest of the facilitators contribute to the conversation. 
 
-At the end of 20 minutes, Jamie introduces the next prompt.
+At the end of the 15 minutes, Jamie introduces the next prompt.
 
 Prompt #2: Write down three things you'd like to see in a NASA program that supports small businesses. 
 
-**Take the next 20 minutes to discuss.** Jamie facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
+**Take the next 15 minutes to discuss.** Jamie facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
 
-At the end of 20 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt.  
+At the end of 15 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt.  
 
 Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written]. What interests or strikes you most?  What would you like to know more about?  What is confusing or doesn't make sense to you?  
 
-**Take the next 20 minutes to discuss.** Jenn facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
+_Note: for Prompt #3, what is the one most important question we're hoping to answer here?_  (flagged for Jenn / Alex)
 
-After 20 minutes, Chris ends the activity, and thanks everyone for their time. He shares:
+**Take the next 30 minutes to discuss.** Jenn facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
+
+After 30 minutes, Jenn ends the activity, and thanks everyone for their time. She shares:
 * What we will do with this information
 
 Jenn closes the workshop with next steps including:
