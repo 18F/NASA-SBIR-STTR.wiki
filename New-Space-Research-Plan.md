@@ -54,7 +54,7 @@ Capture insights into the competitiveness of the program | How do you decide wha
 * One-page explanation of the program (Jenn / Alex)
 
 ## Script
-* Coming soon
+* Jamie to add a condensed version of the research script here. 
 
 #### Method #2: facilitated exercise with potential program participants
 Overarching goal: identify innovative ways to improve the NASA SBIR-STTR program using the [KJ Method](https://methods.18f.gov/discover/kj-method/). 
