@@ -14,10 +14,10 @@ Wednesday, June 28:
 
 Thursday, June 29: facilitated workshop activity from 12pm - 1:30 pm
 
-### Overarching research questions:  
-1. What are the barriers to participation in the NASA SBIR and STTR programs?
-2. What do potential program participants need and want from the program?
-3. How aligned is what potential program participants want and what NASA envisions? If necessary, what can we do to increase alignment?
+### Overarching research question / guiding prompts (Jamie):  
+1. What are your current thoughts around government funding for small businesses and entrepreneurs?
+2. What do potential program participants need and want from a government funded program?  Why?
+3. Do you know about the NASA SBIR / STTR program?  What would you change today if you could?
 
 ### Facilitators
 18F: Chris Goranson, Jamie Albrecht  
