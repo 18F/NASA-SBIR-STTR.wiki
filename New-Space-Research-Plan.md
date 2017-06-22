@@ -82,7 +82,7 @@ Prompt #1: In the next three minutes, write down at least three things you know 
 
 Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes. 
 
-**Take the next 15 minutes to discuss.** Chris facilitates the conversation and Jamie takes notes. The rest of the facilitators contribute to the conversation. 
+**Take the next 15 minutes to discuss.** As a table, discuss for 7 minutes. Facilitators distribute themselves amongst the crowd. Following the discussion, each table nominates one person to present what their table discussed. Chris / Jamie organize stickies with volunteers into themes. 
 
 At the end of the 15 minutes, Jamie introduces the next prompt.
 
@@ -93,6 +93,8 @@ Prompt #2: Write down three things you'd like to see in a NASA program that supp
 At the end of 15 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt.  
 
 Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written]. What interests or strikes you most?  What would you like to know more about?  What is confusing or doesn't make sense to you?  
+
+Note: how much time do we want to carve out for a presentation?  And how much time for follow-up discussion?  This is more of a group back and forth?  Let's still ask folks to write down what questions they have as the presentation goes on.  Let's use a Townhall format: a presentation, attendees write down questions / concerns, and Jenn responds to questions after the presentation. 
 
 _Note: for Prompt #3, what is the one most important question we're hoping to answer here?_  (flagged for Jenn / Alex)
 
@@ -114,7 +116,6 @@ Jenn closes the workshop with next steps including:
 
 ### Backup activity: 
 * A [card sorting](https://methods.18f.gov/validate/card-sorting/) exercise to identify key ingredients of a future pilot project.
-
 
 ### Time
 
