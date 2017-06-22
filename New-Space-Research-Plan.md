@@ -59,7 +59,7 @@ Goals | Prompts
 :----- | :---------
 Understand the perception of government funding, and NASA funding in particular | Write down at least three things you know about how the federal government interacts with small businesses.
 Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a NASA program that supports small businesses.
-Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What interests you?  What would you like to know more about?  What is confusing or doesn't make sense to you? 
+Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What interests you?  What would you like to know more about?  What is confusing or doesn't make sense to you? What questions do you have?
 
 ### Materials
 * Markers
