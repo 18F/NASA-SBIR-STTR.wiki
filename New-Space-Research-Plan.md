@@ -23,7 +23,7 @@ NASA: Jenn Gustetic, Dan Carpenter, and Alex Budz
 Companies and investors that:
 * Have little to know knowledge of the government funding, especially the SBIR and STTR programs, 
 * Have some exposure to government funding and or the program, but have not considered applying,
-* Have not successfully participated in the SBIR and STTR programs previously,
+* Have not successfully participated in the SBIR and STTR programs previously, or
 * Did not respond to the recent NASA request for information  
 
 ### Metrics
