@@ -52,9 +52,10 @@ Capture insights into the competitiveness of the program | How do you decide wha
 * Printouts of 1-page prototype (Jamie)
 * Service blueprint or document of the proposed pilot program?
 * One-page explanation of the program (Jenn / Alex)
+* Consent forms
 
 ## Script
-* Jamie to add a condensed version of the research script here. 
+* [New Space 1:1 script](https://github.com/18F/NASA-SBIR-STTR/wiki/New-Space-Research-Script)
 
 #### Method #2: facilitated exercise with potential program participants
 Overarching goal: identify innovative ways to improve the NASA SBIR-STTR program using the [KJ Method](https://methods.18f.gov/discover/kj-method/). 
