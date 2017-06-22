@@ -5,8 +5,12 @@ The NASA and 18F teams are attending the New Space conference in San Francisco, 
 
 In late 2016 and early 2017, the 18F team spoke to NASA SBIR and STTR participants about their experiences with the programs. Most of our interviewees were already familiar with the program and or had participated before. We did not have a chance to learn from prospective participants unfamiliar with the program. We hope this conference will provide an opportunity to talk to folks in this group. Through 1:1 interviews and a facilitated group activity, we want to learn more about the barriers to applying to the NASA SBIR and STTR programs, and how NASA might improve the program to meet user needs.
 
+
 ### Schedule 
-Wednesday, June 28: innovation panel and 1:1s with participants
+Wednesday, June 28: 
+- Ad-hoc 1:1 "Hallway Testing" Interviews (Jamie / Alex)
+- innovation panel @ 4:15 PM - 5:15 PM
+- 1:1s with participants, 5:30 PM - 6:30 PM 
 
 Thursday, June 29: facilitated workshop activity from 12pm - 1:30 pm
 
