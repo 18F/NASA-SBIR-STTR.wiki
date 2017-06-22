@@ -8,7 +8,7 @@ In late 2016 and early 2017, the 18F team spoke to NASA SBIR and STTR participan
 
 ### Schedule 
 Wednesday, June 28: 
-- Ad-hoc 1:1 "Hallway Testing" Interviews (Jamie / Alex)
+- Ad-hoc 1:1 Interviews using similar, open ended questions from Workshop, or earlier questions from our research (Jamie / Alex)
 - innovation panel @ 4:15 PM - 5:15 PM
 - 1:1s with participants, 5:30 PM - 6:30 PM 
 
@@ -49,9 +49,9 @@ Capture insights into the competitiveness of the program | How do you decide wha
 
 ### Materials
 * Pen and paper to take notes
-* Prototype?
+* Printouts of 1-page prototype (Jamie)
 * Service blueprint or document of the proposed pilot program?
-* Explanation of the program?
+* One-page explanation of the program (Jenn / Alex)
 
 ## Script
 * Coming soon
