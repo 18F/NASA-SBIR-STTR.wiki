@@ -62,9 +62,9 @@ Overarching goal: identify innovative ways to improve the NASA SBIR-STTR program
 
 Goals | Prompts 
 :----- | :---------
-Understand the perception of government funding, and NASA funding in particular | Write down at least three things you know about how the federal government interacts with small businesses.
-Understand what participants would want to see as part of a government-funded program, and why |  Write down three things you'd like to see in a NASA program that supports small businesses.
-Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  What interests you?  What would you like to know more about?  What is confusing or doesn't make sense to you? What questions do you have?
+Understand the perception of government funding, and NASA funding in particular | **Write down at least three things you know about how the federal government interacts with small businesses.**
+Understand what participants would want to see as part of a government-funded program, and why |  **Write down three things you'd like to see in a NASA program that supports small businesses.**
+Identify key characteristics or messaging themes that we could change right now for the SBIR-STTR program | Here are some characteristics of the current SBIR / STTR program [sharing either things verbally, printed, or written].  **What interests you?  What would you like to know more about?  What is confusing or doesn't make sense to you? What questions do you have?**
 
 ### Materials
 * Markers
@@ -77,25 +77,41 @@ Setup: Place sticky notes and markers on each table.  Place large poster paper s
 
 Introduction: Jenn sets the stage for the workshop, what NASA hopes to learn, and introduces the 18F team.  Chris introduces the format of the workshop. 
 
+# Prompt #1 (15 - 20 minutes total): In the next three minutes, write down at least three things you know about how the federal government interacts with small businesses.
+
 Chris introduces the first prompt. Jamie, Jenn, Alex, and Dan distribute themselves throughout the room to repeat the prompt and answer questions from participants as they arise. We will address questions related to the activity, but other topics should be collected for the parking lot. 
 
-Prompt #1: In the next three minutes, write down at least three things you know about how the federal government interacts with small businesses. Participants should do this individually. After three minutes, one by one, ask them to stand up, share their observations, and add each sticky note to the wall. Encourage participants to group similar stickies together in themes. Follow this format for the next two prompts.
+## 3 Minutes
+**In the next three minutes, write down at least three things you know about how the federal government interacts with small businesses.** Participants should do this individually.   
 
-Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes. 
+# 7 minutes
+After three minutes, participants should take the next 7 minutes to share their thoughts as a group at their table. Encourage participants to group similar stickies together in themes.  
 
-**Take the next 15 minutes to discuss.** As a table, discuss for 7 minutes. Facilitators distribute themselves amongst the crowd. Following the discussion, each table nominates one person to present what their table discussed. Chris / Jamie organize stickies with volunteers into themes. 
+# 7 minutes
+When tables are ready, each table should also nominate someone to quickly present and  the stickies and organize into themes on the sticky paper. 
 
-At the end of the 15 minutes, Jamie introduces the next prompt.
+Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes.  Chris / Jamie organize stickies with volunteers into themes. 
 
-Prompt #2: Write down three things you'd like to see in a NASA program that supports small businesses. 
+**At the end of the 15 minutes, Jamie introduces the next prompt.**
 
-**Take the next 15 minutes to discuss.** Jamie facilitates the conversation and Chris takes notes. The rest of the facilitators contribute to the conversation. 
+# Prompt #2: In the next three minutes, write down three things you'd like to see in a NASA program that supports small businesses. 
 
-At the end of 15 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt.  
+## 3 Minutes
+**In the next three minutes, write down three things you'd like to see in a NASA program that supports small businesses. ** Participants should do this individually.   
 
-Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written]. What interests or strikes you most?  What would you like to know more about?  What is confusing or doesn't make sense to you?  
+# 7 minutes
+After three minutes, participants should take the next 7 minutes to share their thoughts as a group at their table. Encourage participants to group similar stickies together in themes.  
 
-Note: how much time do we want to carve out for a presentation?  And how much time for follow-up discussion?  This is more of a group back and forth?  Let's still ask folks to write down what questions they have as the presentation goes on.  Let's use a Townhall format: a presentation, attendees write down questions / concerns, and Jenn responds to questions after the presentation. 
+# 7 minutes
+When tables are ready, each table should also nominate someone to quickly present and  the stickies and organize into themes on the sticky paper. 
+
+Facilitators stand around the room to help participants add stickies to the wall and group items into similar themes.  Chris / Jamie organize stickies with volunteers into themes. 
+
+**At the end of 15 minutes, Jamie turns it over to Jenn, who introduces the third and final prompt, and presentation.**  
+
+# Prompt #3: Here are some characteristics of the current SBIR and STTR programs [sharing either things verbally, printed, or written]. What interests or strikes you most?  What would you like to know more about?  What is confusing or doesn't make sense to you?  
+
+Let's use a Townhall format: a presentation, attendees write down questions / concerns, and Jenn responds to questions after the presentation. 
 
 _Note: for Prompt #3, what is the one most important question we're hoping to answer here?_  (flagged for Jenn / Alex)
 
